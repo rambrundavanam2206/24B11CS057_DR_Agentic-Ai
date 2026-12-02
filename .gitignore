@@ -1,0 +1,12 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Google Cloud credentials
+credentials.json
+**/credentials.json
+
+# Python
+__pycache__/
+venv/
